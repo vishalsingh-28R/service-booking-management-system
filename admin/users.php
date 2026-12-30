@@ -1,0 +1,6 @@
+<?php
+require_once __DIR__ . '/../includes/layout.php';require_admin();
+$users=array_values(array_filter(Database::all('users'),static fn($u)=>$u['role']==='customer'));render_header('Customer accounts');
+?>
+<div class="dashboard-shell"><div class="container"><div class="admin-heading"><div><div class="eyebrow">USER MANAGEMENT</div><h1>Customer accounts</h1><p>View registered customer details and account creation dates.</p></div><div class="admin-avatar"><i class="fa-solid fa-users"></i></div></div><div class="panel-card p-0 overflow-hidden"><div class="p-3"><h2 class="h5 mb-1">Registered customers</h2><div class="small-muted"><?=count($users)?> customer accounts</div></div><div class="table-responsive"><table class="table data-table mb-0"><thead><tr><th>Customer</th><th>Email address</th><th>Contact number</th><th>Registered</th></tr></thead><tbody><?php foreach($users as $u):?><tr><td class="fw-bold"><?=e($u['name'])?></td><td><?=e($u['email'])?></td><td><?=e($u['phone'])?></td><td><?=e(date('d M Y',strtotime($u['created_at'])))?></td></tr><?php endforeach;?></tbody></table></div></div><div class="mt-3"><a class="text-link" href="<?=e(url('admin/index.php'))?>"><i class="fa-solid fa-arrow-left me-1"></i>Back to dashboard</a></div></div></div>
+<?php render_footer(); ?>
