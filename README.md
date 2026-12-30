@@ -27,3 +27,36 @@ The administrator can create categories and providers,review bookings and update
 - Demo contact numbers and provider records are sample data. Replace them with real records only with permission.
 - Bootstrap and jQuery are loaded from public CDNs; the main layout and interactions also include local CSS/JavaScript.
 - An optional JSON demo-storage fallback is used only when a MySQL driver/database is unavailable. With the PDO MySQL driver and imported database enabled,the application uses MySQL.
+## Project Screenshots
+
+![Homepage](./screenshots/01_homepage.png)
+
+![Service Directory](./screenshots/02_service_directory.png)
+
+![Filtered Services](./screenshots/03_filtered_services.png)
+
+![Registration Page](./screenshots/04_registration_page.png)
+
+![Login Page](./screenshots/05_login_page.png)
+
+![Admin Dashboard](./screenshots/06_admin_dashboard.png)
+
+![Admin Categories](./screenshots/07_admin_categories.png)
+
+![Admin Providers](./screenshots/08_admin_providers.png)
+
+![Admin Bookings](./screenshots/09_admin_bookings.png)
+
+![Admin Customers](./screenshots/10_admin_customers.png)
+
+![Customer Dashboard](./screenshots/11_customer_dashboard.png)
+
+![Customer Profile](./screenshots/12_customer_profile.png)
+
+![Customer Bookings](./screenshots/13_customer_bookings.png)
+
+![Booking Form](./screenshots/14_booking_form.png)
+
+![Booking Confirmation](./screenshots/15_booking_confirmation.png)
+
+![Admin Booking Review](./screenshots/16_admin_booking_review.png)
